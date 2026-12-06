@@ -1,6 +1,6 @@
 services:
   portainer-agent:
-    image: portainer/agent:2.45.3
+    image: portainer/agent:2.45.4
     container_name: portainer-agent
     # On a Swarm node the agent runs in cluster mode and asks Docker for
     # its own service name with ContainerInspect(<hostname>) - the hostname
